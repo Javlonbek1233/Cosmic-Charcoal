@@ -1,0 +1,6 @@
+{
+  "name": "Modern Startup Landing Page",
+  "description": "An ultra-modern, high-performant landing page designed with Apple, Stripe, and Linear aesthetics. Features 3D cards, animated glow grids, interactive scroll logic, and beautiful typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
